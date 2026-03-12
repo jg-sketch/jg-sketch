@@ -1,4 +1,4 @@
-# Olá, eu sou o João Gabriel! 👋
+# Olá, eu sou o João Gabriel! 
 
 Graduando em **Análise e Desenvolvimento de Sistemas (ADS)** pela **Infnet**.
 
