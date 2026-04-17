@@ -21,14 +21,12 @@ Pandas, NumPy, SQL (MySQL, SQLite), SQLAlchemy e Google Looker Studio.
 
 **Outros:**  
 Facilidade com **Excel** e domínio das IDEs **IntelliJ** e **Visual Studio**.
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jg-sketch&layout=pie)%5D(https://github.com/anuraghazra/github-readme-stats)
 
 ## Estatísticas e Projetos em Destaque
 
 ### AT---IMDB-TOP-250-
 Projeto de final de período focado em **Web Scraping**, tratamento de dados com **Pandas** e persistência em **SQL**.
-
-### C-Sharp-e-.NET
-Repositório dedicado à revisão de matéria e exercícios de lógica aplicada ao ecossistema **.NET**.
 
 ### Projeto-em-pipeline-de-ETL-com-Python
 Projeto em **Python** desenvolvido para demonstrar o fluxo **ETL (Extração, Transformação e Carregamento)**, aplicando tratamento de dados e organização de pipelines.
