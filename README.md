@@ -21,7 +21,8 @@ Pandas, NumPy, SQL (MySQL, SQLite), SQLAlchemy e Google Looker Studio.
 
 **Outros:**  
 Facilidade com **Excel** e domínio das IDEs **IntelliJ** e **Visual Studio**.
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jg-sketch&layout=pie)%5D(https://github.com/anuraghazra/github-readme-stats)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jg-sketch&layout=pie)
 
 ## Estatísticas e Projetos em Destaque
 
