@@ -35,6 +35,22 @@ Projeto em **Python** desenvolvido para demonstrar o fluxo **ETL (Extração, Tr
 ### Criando-um-Dashboard-de-Vendas-do-Xbox-com-Excel
 Dashboard de **Vendas Xbox** desenvolvido para análise de métricas de **subscrição, receita e performance de produtos**, utilizando **Google Sheets e Excel**.
 
+### Cadastro-Hamburgeria-CSharp
+Projeto em **C#** para gerenciamento de cadastro de uma hamburgueria, permitindo registrar clientes, pedidos e produtos. O sistema inclui funcionalidades para adicionar, editar, remover e listar
+
+### projetoBarbeariaHMTL 
+Site institucional moderno para barbearia, com design elegante, responsivo e funcional.
+
+### projetoRestauranteHMTL
+Site institucional moderno para restaurante, com design elegante, responsivo e funcional.
+
+### ConsolesEJogosJoaoGabApp
+Este é um projeto de Aplicativo Web ASP.NET Core, com a tematica de uma loja que vende consoles e jogos. 
+
+### TP2-CSharp-Jo-o-Gabriel 
+Trabalho de C# da faculdade sobre Razor Pages
+
+
 ## 📫 Como me encontrar
 
 - 📧 **Email:** joao.gabriel.hermida@gmail.com  
